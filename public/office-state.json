@@ -1,0 +1,80 @@
+{
+    "office":  {
+                   "status":  "online",
+                   "lastUpdate":  "2026-03-22T19:42:04Z",
+                   "agents":  [
+                                  {
+                                      "id":  "XAE-Core",
+                                      "name":  "Master Control",
+                                      "status":  "idle",
+                                      "health":  100,
+                                      "task":  "None",
+                                      "history":  [
+
+                                                  ],
+                                      "config":  {
+                                                     "tone":  "aggressive"
+                                                 }
+                                  },
+                                  {
+                                      "id":  "Vector-SEO",
+                                      "name":  "SEO Strategist",
+                                      "status":  "idle",
+                                      "health":  95,
+                                      "task":  "None",
+                                      "history":  [
+                                                      {
+                                                          "time":  "19:42",
+                                                          "task":  "None",
+                                                          "result":  "success"
+                                                      }
+                                                  ],
+                                      "config":  {
+                                                     "keywords":  "youtube, trending"
+                                                 }
+                                  },
+                                  {
+                                      "id":  "Pulse-Content",
+                                      "name":  "Content Engine",
+                                      "status":  "idle",
+                                      "health":  98,
+                                      "task":  "None",
+                                      "history":  [
+
+                                                  ],
+                                      "config":  {
+                                                     "platform":  "all"
+                                                 }
+                                  },
+                                  {
+                                      "id":  "Signal-Ops",
+                                      "name":  "Social Handler",
+                                      "status":  "working",
+                                      "health":  90,
+                                      "task":  "None",
+                                      "history":  [
+
+                                                  ],
+                                      "config":  {
+                                                     "frequency":  "high"
+                                                 }
+                                  },
+                                  {
+                                      "id":  "Nexus-Analytics",
+                                      "name":  "Data Analyst",
+                                      "status":  "idle",
+                                      "health":  100,
+                                      "task":  "None",
+                                      "history":  [
+
+                                                  ],
+                                      "config":  {
+                                                     "metric":  "CTR"
+                                                 }
+                                  }
+                              ],
+                   "logs":  [
+
+                            ]
+               }
+}
